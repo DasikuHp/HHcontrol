@@ -1,0 +1,48 @@
+HHcontrol
+=========
+
+Este proyecto es una adaptación y reescritura de:
+
+  Eye-Tracking-Page-Scrolling ("Eye Scroll")
+  https://github.com/1Kyryll/Eye-Tracking-Page-Scrolling
+  Copyright (c) 2026 Kyrylo Pavlenko — licencia MIT
+
+De la obra original se conservan estas ideas de diseño, que son buenas y
+están bien elegidas:
+
+  - medir la mirada como desviación respecto a una posición de reposo en
+    lugar de estimar un punto absoluto en pantalla
+  - tomar como referencia las comisuras del ojo, que no se desplazan al
+    bajar los párpados
+  - una banda central de lectura donde no ocurre nada
+  - suavizado asimétrico: acelerar suave, frenar rápido
+  - enviar el scroll a la ventana bajo el puntero del ratón, lo que evita
+    tener que escribir una extensión por navegador
+  - vivir en la bandeja del sistema, sin ventanas
+
+Los cambios introducidos están documentados en docs/MEJORAS.md.
+
+Texto de la licencia de la obra original:
+
+-----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Kyrylo Pavlenko
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

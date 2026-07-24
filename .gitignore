@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
-gaze_model.joblib
+*.egg-info/
+build/
+dist/
+face_landmarker.task
